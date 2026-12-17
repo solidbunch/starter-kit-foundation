@@ -1,5 +1,5 @@
 # Run from original node image
-FROM node:18.20.8-alpine3.21
+FROM node:26.15.0-alpine3.25
 
 RUN apk add --no-cache \
     bash

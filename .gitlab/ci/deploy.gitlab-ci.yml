@@ -60,7 +60,6 @@
     paths:
       - web/wp-content/themes/${WP_DEFAULT_THEME}/assets/build/
       - web/wp-content/themes/${WP_DEFAULT_THEME}/blocks/
-      - web/wp-content/themes/${WP_DEFAULT_THEME}/mix-manifest.json
     exclude:
       - web/wp-content/themes/${WP_DEFAULT_THEME}/node_modules/**
 

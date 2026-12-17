@@ -36,7 +36,7 @@ its variable is `APP_DATABASE_IMAGE`) and published to `ghcr.io/solidbunch/start
 | `nginx` | `nginx:1.30.7-alpine3.24` | + Basic Auth setup script (`15-setup-basic-auth.sh`) — follows the **stable** branch (1.30.x), not mainline: it gets the same security fixes with fewer feature changes; keep bumping within it |
 | `cron` | `alpine:3.24.4` | + `docker-cli` only (no Docker-in-Docker) — runs `docker compose exec` from the host's daemon via the mounted socket |
 | `composer` | built `FROM ${APP_PHP_IMAGE}` | + Composer 2.11.2 binary, git/svn/hg/unzip tooling |
-| `node` | `node:18.20.8-alpine3.21` | theme asset builds — 3.21 is the newest Alpine variant upstream ever published for Node 18 (Node 18 itself reached EOL 2025-04-30; a major-version bump is a separate, larger task) |
+| `node` | `node:26.15.0-alpine3.25` | theme asset builds — kept in sync with `APP_NODE_IMAGE` in `config/environment/.env.main` |
 | `certbot` | `alpine:3.24.4` | + `certbot`, `openssl`, `libpsl-utils` (`psl` CLI, apex/subdomain detection for `sh/system/certbot.sh` — see that script and `kit-modules/basis/CLAUDE.md`'s DNS-provider notes for the rule) — current tag `5.6.0-alpine3.24.4` (certbot version from apk — update the tag when it changes) |
 | `iac` | `debian:13.7-slim` | Terraform 1.17.2, Terragrunt 1.2.2, Ansible 15.0.0 (ansible-core 2.22 needs Python ≥3.13, so the Debian 13 base is required), AWS CLI 2.41.1, gcloud, pinned versions via build ARGs, + `psl` (Debian package providing the same `psl` CLI as `certbot`'s `libpsl-utils`, used by `kit-modules/basis/sh/dns.sh`) — current tag `1.2.0` (this service pins its own version scheme, not an alpine/upstream tag) |
 

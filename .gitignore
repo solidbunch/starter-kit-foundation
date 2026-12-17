@@ -23,6 +23,13 @@ ehthumbs.db
 *.codekit3
 
 
+#===================#
+#      AI Files     #
+#===================#
+.ai
+.junie
+
+
 #===================================#
 #      Log, map files, cache        #
 #===================================#
@@ -140,4 +147,3 @@ tmp/**
 !.claude/settings.json
 !.claude/qa-login.json
 .playwright-mcp/
-

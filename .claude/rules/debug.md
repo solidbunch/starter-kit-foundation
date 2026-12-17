@@ -59,8 +59,8 @@ file, or a hardcoded `XDEBUG_TRIGGER` param in a URL.
 When a change doesn't show up on the page, the explanation is almost always local. Rule them out in
 this order before reaching for anything cleverer:
 
-1. Did the asset actually rebuild? (`npm run dev` / `make watch` running, `mix-manifest.json`
-   timestamp, the compiled file in `build/` containing your change)
+1. Did the asset actually rebuild? (`npm run dev` / `make watch` running, the compiled file in
+   `build/` containing your change)
 2. Browser cache — hard refresh, or check the response headers for the asset you expect.
 3. The right file — is the page loading the theme's bundle or the plugin's, and is the selector
    you edited the one that actually wins?
