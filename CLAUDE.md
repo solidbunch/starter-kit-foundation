@@ -96,6 +96,7 @@ make core-install                        # Run WP core install script inside the
 make run <service> [cmd]                 # One-off container run via docker-compose.toolkit.yml (sh/dev/run.sh)
 make exec <service> [cmd]                # Exec into a running container (sh/dev/run.sh)
 make watch                               # npm watch + BrowserSync for theme development
+make npm-prod                            # Run the theme's production npm build in a one-off Node container
 make lint                                # Lint theme: PHP (PSR-12) + JS — run before committing theme changes
 make secret                              # Generate .env.secret from template (skips if it exists)
 make env [env]                           # Rebuild root .env from source files only (no docker)
