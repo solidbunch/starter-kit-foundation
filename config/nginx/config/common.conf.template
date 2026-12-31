@@ -100,15 +100,8 @@
         try_files $uri $uri/ /index.php?$args;
     }
 
-    # llms.txt
-    location ~ ^/llms.txt {
-        allow all;
-        expires off;
-        try_files $uri $uri/ /index.php?$args;
-    }
-
-    # llms-full.txt
-    location ~ ^/llms-full.txt {
+    # llms.txt and llms-full.txt
+    location ~ ^/llms(-full)?\.txt$ {
         allow all;
         expires off;
         try_files $uri $uri/ /index.php?$args;
